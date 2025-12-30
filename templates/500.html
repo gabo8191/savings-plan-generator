@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}500 - Server Error{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-6 col-md-8">
+        <div class="main-card">
+            <div class="card-body text-center p-5">
+                <i class="bi bi-x-circle-fill text-danger error-icon"></i>
+                <h1 class="mt-4">500</h1>
+                <h3>Internal Server Error</h3>
+                <p class="text-muted mt-3">
+                    Something went wrong on our end. Please try again later.
+                </p>
+                <a href="{{ url_for('main.index') }}" class="btn btn-primary-custom mt-3">
+                    <i class="bi bi-house-fill"></i> Go Home
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
